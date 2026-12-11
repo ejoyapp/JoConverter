@@ -1,15 +1,15 @@
 {
   "$comment": "Update manifest — host at repo root on the main branch. Fetched via raw.githubusercontent.com. Update this file as part of every release; the app falls back to the GitHub Releases API if this file is unreachable.",
-  "version": "2.0.2",
-  "releaseDate": "2026-12-10",
+  "version": "2.0.3",
+  "releaseDate": "2026-12-11",
   "notes": {
     "en": "Added resource favorites for websites, creators, and video links, with categories, search, and quick actions.\nIntroduced Discover, combining local favorites and history search, website search shortcuts, and RSS, Atom, and JSON Feed aggregation.\nIntegrated official Pexels and Pixabay video search, with pagination, local caching, API key file configuration, and download format selection.\nAdded a built-in usage guide powered by ejoy-layout, featuring structured headings, step lists, highlighted actions, and adaptive text layout.\nRefined tab icons, dialog stacking, button layouts, and light-mode frosted styling, and added automatic system-language matching on first launch."
   },
   "assets": {
-    "win-setup":      "https://github.com/ejoyapp/joconverter/releases/download/v2.0.2/JoConverter-Setup-2.0.2.0-x64.exe", 
-    "win-portable":   "https://github.com/ejoyapp/joconverter/releases/download/v2.0.2/JoConverter-Setup-2.0.2.0-x64.exe",
-    "mac-dmg":        "https://github.com/ejoyapp/joconverter/releases/download/v2.0.2/JoConverter-Setup-2.0.2.0-x64.dmg",
-    "linux-appimage": "https://github.com/ejoyapp/joconverter/releases/download/v2.0.2/JoConverter-Setup-2.0.2.0-x64.AppImage"
+    "win-setup":      "https://github.com/ejoyapp/joconverter/releases/download/v2.0.3/JoConverter-Setup-2.0.3.0-x64.exe", 
+    "win-portable":   "https://github.com/ejoyapp/joconverter/releases/download/v2.0.3/JoConverter-Setup-2.0.3.0-x64.exe",
+    "mac-dmg":        "https://github.com/ejoyapp/joconverter/releases/download/v2.0.3/JoConverter-Setup-2.0.3.0-x64.dmg",
+    "linux-appimage": "https://github.com/ejoyapp/joconverter/releases/download/v2.0.3/JoConverter-Setup-2.0.3.0-x64.AppImage"
   },
   "stores": {
     "macstore":"macappstore://itunes.apple.com/app/id0000000000",
