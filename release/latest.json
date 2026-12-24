@@ -1,15 +1,15 @@
 {
   "$comment": "Update manifest — host at repo root on the main branch. Fetched via raw.githubusercontent.com. Update this file as part of every release; the app falls back to the GitHub Releases API if this file is unreachable.",
-  "version": "2.1.2",
-  "releaseDate": "2026-12-20",
+  "version": "2.1.3",
+  "releaseDate": "2026-12-24",
   "notes": {
-    "en": "Improved playback while downloading with clearer buffering indicators and smoother seeking. \nAdded a one-time privacy consent prompt for optional anonymous usage analytics and refined the About dialog layout."
+    "en": "Improved Fetch detection with manual selection between Automatic, Direct Download, and Web Page modes. \nAdded a multi-threaded File Hash tool with six algorithms, checksum verification, download integration, history, and version comparison."
   },
   "assets": {
-    "win-setup":      "https://github.com/ejoyapp/joconverter/releases/download/v2.1.2/JoConverter-Setup-2.1.2.0-x64.exe", 
-    "win-portable":   "https://github.com/ejoyapp/joconverter/releases/download/v2.1.2/JoConverter-Setup-2.1.2.0-x64.exe",
-    "mac-dmg":        "https://github.com/ejoyapp/joconverter/releases/download/v2.1.2/JoConverter-Setup-2.1.2.0-x64.dmg",
-    "linux-appimage": "https://github.com/ejoyapp/joconverter/releases/download/v2.1.2/JoConverter-Setup-2.1.2.0-x64.AppImage"
+    "win-setup":      "https://github.com/ejoyapp/joconverter/releases/download/v2.1.3/JoConverter-Setup-2.1.3.0-x64.exe", 
+    "win-portable":   "https://github.com/ejoyapp/joconverter/releases/download/v2.1.3/JoConverter-Setup-2.1.3.0-x64.exe",
+    "mac-dmg":        "https://github.com/ejoyapp/joconverter/releases/download/v2.1.3/JoConverter-Setup-2.1.3.0-x64.dmg",
+    "linux-appimage": "https://github.com/ejoyapp/joconverter/releases/download/v2.1.3/JoConverter-Setup-2.1.3.0-x64.AppImage"
   },
   "stores": {
     "macstore":"macappstore://itunes.apple.com/app/id0000000000",
